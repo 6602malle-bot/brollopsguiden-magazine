@@ -12,7 +12,7 @@ Sidbilder och text tas fram ur PDF-filen, och den kan inte hämtas automatiskt. 
 
 ## Struktur
 - `src/index.html` – artefaktens version av sidan (källan).
-- `index.html` – byggd med `python3 tools/build_site.py`: alltid publikt läge, utan admin.
+- `index.html`, `nummer/`, `og/`, `sitemap.xml`, `robots.txt` – byggs med `python3 tools/build_site.py`: alltid publikt läge utan admin, med SEO (meta, Open Graph, hreflang, JSON-LD, förrenderat innehåll och en sida per nummer). Webbadressen ställs in i `tools/site.json`.
 - `pub/` – nummer, sidbilder och texter.
 - `tools/sync.py` – för över ändringar från databasen till `pub/`.
 
